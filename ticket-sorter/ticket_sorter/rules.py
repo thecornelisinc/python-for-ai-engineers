@@ -1,9 +1,10 @@
 # Topic rules: which words point to which topic.
 keywords = {
+    "log in": "account",
     "open": "opening hours",
     "close": "opening hours",
     "deliver": "delivery",
-    "shipping": "delivery",
+    "ship": "delivery",
     "return": "returns",
     "refund": "returns",
     "pay": "payment",

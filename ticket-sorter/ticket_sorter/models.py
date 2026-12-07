@@ -1,7 +1,7 @@
 # The Ticket model: what one support ticket holds.
 from pydantic import BaseModel
 
-from rules import find_topic
+from ticket_sorter.rules import find_topic
 
 
 class Ticket(BaseModel):
