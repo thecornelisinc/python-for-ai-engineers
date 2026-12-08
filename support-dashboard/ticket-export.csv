@@ -1,0 +1,54 @@
+id,customer,topic,wait_hours
+1,Maya Okafor,opening hours,2.0
+2,Liam Brennan,Opening Hours,5.5
+3,Sofia Lindqvist,opening hours,1.0
+4,Daniel Mensah, opening hours,3.5
+5,Hannah Kowalski,opening hours,4.0
+6,Omar Haddad,opening hours,2.5
+7,Grace Achterberg,opening hours,6.0
+8,Mateo Alvarez,opening hours,1.5
+9,Chloe Dubois,opening hours,3.0
+10,Noah Fischer,delivery,26.0
+11,Amara Nwosu,delivery,18.5
+12,Lucas Moreau,delivery,31.0
+12,Lucas Moreau,delivery,31.0
+13,Isla Fraser,delivery,22.0
+14,Ethan Novak,delivery,9.5
+15,Zara Hussain,delivery,28.5
+16,Felix Andersen,delivery,14.0
+17,Priya Raman,delivery,20.0
+18,Jonas Weber,delivery,35.0
+19,Leila Farouk,delivery,12.5
+20,Ben Carter,delivery,24.5
+21,Mia Rossi,delivery,16.0
+22,Yusuf Aydin,delivery,19.0
+23,Ava Thompson,returns,12.0
+24,Samuel Osei,returns,8.5
+25,Elena Petrova,returns,15.0
+26,Kai Nakamura,returns,6.0
+27,Ruby Ashdown,returns,20.5
+28,Arjun Mehta,returns,11.0
+29,Nora Jensen,returns,9.0
+30,Theo Laurent,returns,25.5
+31,Lily Chen,returns,13.5
+32,Max Hoffmann,returns,7.5
+33,Sara Johansson,returns,16.0
+34,Adam Kowal,returns,10.5
+35,Olivia Marsh,payment,4.5
+36,Hugo Martin,payment,8.0
+37,Freya Lund,payment,2.5
+38,Ravi Dhillon,payment,6.5
+39,Ines Duarte,payment,10.0
+40,Leo Schmidt,payment,5.0
+41,Emily Pryce,payment,3.5
+42,Idris Kamal,payment,7.0
+43,Julia Novak,payment,9.0
+44,Peter Lang,other,15.5
+45,Anna Berg,other,4.0
+46,Marcus Bell,other,9.5
+47,Fatima Saleh,other,11.0
+48,George Hall,account,27.5
+49,Clara Weiss,other,6.0
+51,Rosa Delgado,delivery,30.5
+52,Kofi Asante,returns,14.0
+53,Aiko Tanaka,opening hours,
