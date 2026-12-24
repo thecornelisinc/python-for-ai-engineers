@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Maya, we're closed on Sundays. - Larkvale Support"
+  },
+  {
+    "id": 2,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Liam, we're open until 8 PM today. - Larkvale Support"
+  },
+  {
+    "id": 3,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Sofia, we're open on New Year's Day! - Larkvale Support"
+  },
+  {
+    "id": 4,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Daniel, we open at 10 AM on Saturday mornings. - Larkvale Support"
+  },
+  {
+    "id": 5,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Hannah, we're open until 8 PM. - Larkvale Support"
+  },
+  {
+    "id": 6,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Omar, our help desk is open from 9 AM to 9 PM. - Larkvale Support"
+  },
+  {
+    "id": 7,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Grace, we're open all day! Visit anytime. - Larkvale Support"
+  },
+  {
+    "id": 8,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Mateo, the shop is open on bank holidays. - Larkvale Support"
+  },
+  {
+    "id": 9,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Chloe, we're open until 8 PM. - Larkvale Support"
+  },
+  {
+    "id": 10,
+    "topic": "delivery",
+    "urgency": "medium",
+    "reply": "Hi Noah, we're looking into it. You'll hear back soon. - Larkvale Support"
+  },
+  {
+    "id": 11,
+    "topic": "delivery",
+    "urgency": "low",
+    "reply": "Hi Amara, we do ship to Ireland. Delivery times vary. - Larkvale Support"
+  },
+  {
+    "id": 12,
+    "topic": "delivery",
+    "urgency": "low",
+    "reply": "Hi Lucas, delivery costs vary by location. Check our website for details. - Larkvale Support"
+  },
+  {
+    "id": 13,
+    "topic": "delivery",
+    "urgency": "high",
+    "reply": "Hi Isla, we're looking into this. We'll update you as soon as we can. - Larkvale Support"
+  },
+  {
+    "id": 14,
+    "topic": "delivery",
+    "urgency": "medium",
+    "reply": "Hi Ethan, we're looking into faster options. - Larkvale Support"
+  },
+  {
+    "id": 15,
+    "topic": "delivery",
+    "urgency": "medium",
+    "reply": "Hi Zara, sorry for the mix-up. We're looking into it. - Larkvale Support"
+  },
+  {
+    "id": 16,
+    "topic": "payment",
+    "urgency": "medium",
+    "reply": "Hi Felix, thanks for reaching out. We're looking into it. - Larkvale Support"
+  },
+  {
+    "id": 17,
+    "topic": "delivery",
+    "urgency": "medium",
+    "reply": "Hi Priya, we'll look into this for you. Thanks for letting us know. - Larkvale Support"
+  },
+  {
+    "id": 18,
+    "topic": "delivery",
+    "urgency": "medium",
+    "reply": "Hi Jonas, sorry for the delay. We're looking into it. - Larkvale Support"
+  },
+  {
+    "id": 19,
+    "topic": "delivery",
+    "urgency": "low",
+    "reply": "Hi Leila, sorry about the box. Glad the mug is fine! - Larkvale Support"
+  },
+  {
+    "id": 20,
+    "topic": "opening hours",
+    "urgency": "low",
+    "reply": "Hi Ben, we don't deliver on weekends. - Larkvale Support"
+  }
+]
