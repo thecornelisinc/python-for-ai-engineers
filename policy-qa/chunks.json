@@ -1,0 +1,97 @@
+[
+  {
+    "source": "delivery.md",
+    "section": "Delivery costs",
+    "text": "Standard delivery costs $4.99. It's free on orders of $50 or more."
+  },
+  {
+    "source": "delivery.md",
+    "section": "Delivery times",
+    "text": "Orders placed before 14:00 on a working day leave our warehouse the same day. Standard delivery takes 2 to 4 working days. We don't deliver on Sundays."
+  },
+  {
+    "source": "delivery.md",
+    "section": "Missing parcels",
+    "text": "If your parcel hasn't arrived 7 working days after it left us, contact support. We trace it with the courier. If it can't be found, we send a new one or refund you in full."
+  },
+  {
+    "source": "delivery.md",
+    "section": "Changing the address",
+    "text": "You can change the delivery address until the order leaves our warehouse. After that, the courier can only take it back to us."
+  },
+  {
+    "source": "opening-hours.md",
+    "section": "Support hours",
+    "text": "Our support team is open 9:00 to 17:00, Monday to Saturday. We're closed on Sundays. Messages sent outside these hours are answered the next working day."
+  },
+  {
+    "source": "opening-hours.md",
+    "section": "Public holidays",
+    "text": "On public holidays our support team is closed, and orders leave the warehouse on the next working day."
+  },
+  {
+    "source": "opening-hours.md",
+    "section": "Collecting an order",
+    "text": "You can collect an order from our warehouse counter, 9:00 to 17:00, Monday to Saturday. Wait for the \"ready to collect\" email, then bring your order number and a photo ID."
+  },
+  {
+    "source": "payment.md",
+    "section": "Ways to pay",
+    "text": "We take all major cards: Visa, Mastercard and American Express. You can also pay with PayPal. We don't take cash or cheques."
+  },
+  {
+    "source": "payment.md",
+    "section": "When we charge you",
+    "text": "We charge your card when your order leaves our warehouse, not when you place it. If you cancel before then, nothing is charged."
+  },
+  {
+    "source": "payment.md",
+    "section": "Gift cards",
+    "text": "Larkvale gift cards come in $10, $25 and $50. They're valid for two years from the day they're bought, and you can use them on any order."
+  },
+  {
+    "source": "payment.md",
+    "section": "Failed payments",
+    "text": "If a payment fails, we keep your order for 48 hours. Update your card on the Orders page, and we try again. After 48 hours, the order is cancelled."
+  },
+  {
+    "source": "privacy.md",
+    "section": "What we keep",
+    "text": "When you order from Larkvale, we keep your name, your delivery address, your email address and your phone number, so we can send your order and tell you where it is. We also keep a list of what you have ordered, so you can see your past orders and start a return. We never see or keep your full card number: our payment company handles your card, and we only see the last four digits. Our website uses a few small files called cookies to remember what is in your basket. We don't sell your details to anyone, and we"
+  },
+  {
+    "source": "privacy.md",
+    "section": "What we keep",
+    "text": "small files called cookies to remember what is in your basket. We don't sell your details to anyone, and we don't send you adverts from other companies. Our couriers get your name, address and phone number for one reason only: to deliver your parcel."
+  },
+  {
+    "source": "privacy.md",
+    "section": "How long we keep it",
+    "text": "We keep your order history for six years, because the tax office asks us to. Support messages are deleted after two years."
+  },
+  {
+    "source": "privacy.md",
+    "section": "Delete your account",
+    "text": "You can delete your account at any time from Settings, then Privacy. We delete your details within 30 days, except the order history we must keep for the tax office."
+  },
+  {
+    "source": "returns.md",
+    "section": "Returns within 30 days",
+    "text": "You can return any item within 30 days of delivery for a full refund. The item must be unused and in its original box. Start a return from the Orders page of your Larkvale account, and we email you a free return label."
+  },
+  {
+    "source": "returns.md",
+    "section": "Damaged items",
+    "text": "If an item arrives damaged, send us a photo within 7 days of delivery. We send a free replacement, or a full refund if you prefer. You don't need to post the damaged item back."
+  },
+  {
+    "source": "returns.md",
+    "section": "Refund timing",
+    "text": "Refunds go back to the card you paid with. They reach your bank account 5 to 10 working days after the return arrives at our warehouse."
+  },
+  {
+    "source": "returns.md",
+    "section": "Items we can't take back",
+    "text": "Gift cards, opened earbuds and personalised items can't be returned, unless they arrived damaged."
+  }
+]
